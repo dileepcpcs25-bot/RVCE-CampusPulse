@@ -1,0 +1,13 @@
+{
+  "name": "rvce-campuspulse",
+  "version": "2.0.0",
+  "description": "RVCE CampusPulse integrated with Accessible Route Adviser, interactive Google-Maps-style campus map, and Node.js JSON backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/server.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
